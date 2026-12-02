@@ -10,7 +10,7 @@
     "url": "https://github.com/wimleers/homebridge-sma-home-manager/issues"
   },
   "dependencies": {
-    "modbus-serial": "^7.7.3",
+    "modbus-serial": "^8.0.25",
     "utils": "^0.3.1",
     "node-persist": "^2.1.0",
     "bonjour-service": "^1.1.0"
